@@ -45,8 +45,7 @@ El orden importa: cada script depende de los anteriores.
 
 ## Conexión
 
-La cadena de conexión **no** está en este repositorio porque contiene la contraseña de la base de datos. Se guarda en la variable `DATABASE_URL` del archivo `.env` del backend y en la configuración de Render. Pídesela al Rol 3.
-
+La cadena de conexión **no** está en este repositorio porque contiene la contraseña de la base de datos. Se guarda en la variable `DATABASE_URL` del archivo `.env` del backend y en la configuración de Render. Está en un canal privado con contraseña de seguridad en el archivo. Si la necesitas de nuevo, pídela. 
 ## Próximos pasos
 
 - [x] Catálogo de consultas SQL para el backend.
